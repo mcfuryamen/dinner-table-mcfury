@@ -2,20 +2,4 @@
 
 # The Dinner Table Argument Line
 
-Entry for the make.fun bounty [The Dinner Table Argument Line](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1).
-
-## The line
-
-> Butter belongs on the table, not in the fridge, and cold butter that tears the bread is a host's failure, not the guest's.
-
-122 characters, 23 words, one sentence. An unpopular food opinion that assigns blame at the dinner table — the kind of line a guest would actually blurt out mid-meal.
-
-## How it works
-
-`main.ts` (Node 22+) writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`). It is fully deterministic — two runs produce byte-identical output — and it self-checks the competition gate (1–180 characters, single line, not only whitespace) before writing.
-
-## Run
-
-```sh
-node main.ts
-```
+Entry for the make.fun bounty "The Dinner Table Argument Line". The program writes one unpopular food opinion — 120 characters defending ketchup on spaghetti — to `/output/entry.txt`.
